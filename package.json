@@ -1,0 +1,34 @@
+{
+  "name": "fix-claude-session",
+  "version": "0.1.0",
+  "description": "Diagnose, repair, and extract context from corrupted Claude Code session JSONL files",
+  "type": "module",
+  "bin": {
+    "fix-claude-session": "./fix-claude-session.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "session",
+    "repair",
+    "recovery",
+    "jsonl",
+    "tool-use",
+    "corruption"
+  ],
+  "author": "Isaac Burbank",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IMBurbank/fix-claude-session"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "fix-claude-session.mjs"
+  ]
+}
